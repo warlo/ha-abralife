@@ -9,5 +9,5 @@
   "issue_tracker": "https://github.com/warlo/ha-abralife/issues",
   "loggers": ["custom_components.abralife"],
   "requirements": [],
-  "version": "0.1.2"
+  "version": "0.1.3"
 }

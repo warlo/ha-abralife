@@ -162,10 +162,9 @@ rm -rf .ha-config
 
 ## 4. Install on your real Home Assistant
 
-1. HACS > ⋮ > **Custom repositories** > `https://github.com/warlo/ha-abralife`,
-   type **Integration** > **Add**.
-2. Search for **Abra** > **Download** > restart Home Assistant.
-3. Settings > Devices & services > Add integration > **Abra**.
+1. In Home Assistant, open **HACS**, search for **Abra**, select **Download**,
+   and restart Home Assistant.
+2. Settings > Devices & services > Add integration > **Abra**.
 
 HACS installs releases (and the latest version of the main branch). To try
 changes that aren't released yet, copy `custom_components/abralife` into the

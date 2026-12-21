@@ -1,6 +1,6 @@
 # Abra (Abralife) for Home Assistant
 
-[![HACS Custom](https://img.shields.io/badge/HACS-Custom-41BDF5.svg)](https://hacs.xyz/docs/faq/custom_repositories)
+[![HACS Default](https://img.shields.io/badge/HACS-Default-41BDF5.svg)](https://github.com/hacs/integration)
 [![Validate](https://github.com/warlo/ha-abralife/actions/workflows/validate.yml/badge.svg)](https://github.com/warlo/ha-abralife/actions/workflows/validate.yml)
 [![Tests](https://github.com/warlo/ha-abralife/actions/workflows/tests.yml/badge.svg)](https://github.com/warlo/ha-abralife/actions/workflows/tests.yml)
 
@@ -70,11 +70,8 @@ report how it works.
 Or by hand:
 
 1. In Home Assistant, open **HACS**.
-2. Open the menu (⋮, top right) and choose **Custom repositories**.
-3. Enter `https://github.com/warlo/ha-abralife`, choose type
-   **Integration**, and select **Add**.
-4. Search for **Abra** in HACS and select **Download**.
-5. Restart Home Assistant.
+2. Search for **Abra** and select **Download**.
+3. Restart Home Assistant.
 
 ### Manually
 
@@ -141,8 +138,8 @@ did not return data. Open an issue and include the log.
 this integration has only been tested with some. Please open an
 [issue](https://github.com/warlo/ha-abralife/issues) and attach the
 diagnostics file: **Settings > Devices & services > Abra > ⋮ > Download
-diagnostics**. Tokens, e-mail addresses, serial numbers and MAC addresses are
-removed from that file.
+diagnostics**. Tokens, e-mail addresses, home names, serial numbers and MAC
+addresses are removed from that file.
 
 **Debug logging**: **Settings > Devices & services > Abra > ⋮ > Enable debug
 logging**, reproduce the problem, then disable it again to download the log.
