@@ -16,8 +16,8 @@ You need [git](https://git-scm.com/), and Python 3.12 or newer or
 Docker.
 
 ```sh
-git clone https://github.com/warlo/hass-abralife.git
-cd hass-abralife
+git clone https://github.com/warlo/ha-abralife.git
+cd ha-abralife
 ```
 
 ## 1. Check your account with the probe script
@@ -70,7 +70,7 @@ All checks passed. The Home Assistant integration should work with this account.
 
 | Output | Meaning |
 | --- | --- |
-| Step 1 says `FAILED: Incorrect username or password` | Check the details in the Abra app. If they work there, [open an issue](https://github.com/warlo/hass-abralife/issues) with the output. |
+| Step 1 says `FAILED: Incorrect username or password` | Check the details in the Abra app. If they work there, [open an issue](https://github.com/warlo/ha-abralife/issues) with the output. |
 | Step 2 says `FAILED` | Sign-in works, but staying signed in doesn't. Please open an issue with the output. |
 | Step 3 says `FAILED: the API refused this account` | The account signs in, but Abra's API returns no data for it. |
 | A warning that Abra rejected the extended query | It still works, using a simpler query. Please open an issue so the query can be updated. |
@@ -162,7 +162,7 @@ rm -rf .ha-config
 
 ## 4. Install on your real Home Assistant
 
-1. HACS > ⋮ > **Custom repositories** > `https://github.com/warlo/hass-abralife`,
+1. HACS > ⋮ > **Custom repositories** > `https://github.com/warlo/ha-abralife`,
    type **Integration** > **Add**.
 2. Search for **Abra** > **Download** > restart Home Assistant.
 3. Settings > Devices & services > Add integration > **Abra**.
@@ -173,7 +173,7 @@ changes that aren't released yet, copy `custom_components/abralife` into the
 
 ## 5. Reporting a problem
 
-[Open an issue](https://github.com/warlo/hass-abralife/issues/new/choose)
+[Open an issue](https://github.com/warlo/ha-abralife/issues/new/choose)
 with:
 
 1. What you did, what you expected, and what happened.

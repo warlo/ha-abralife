@@ -1,8 +1,8 @@
 # Abra (Abralife) for Home Assistant
 
 [![HACS Custom](https://img.shields.io/badge/HACS-Custom-41BDF5.svg)](https://hacs.xyz/docs/faq/custom_repositories)
-[![Validate](https://github.com/warlo/hass-abralife/actions/workflows/validate.yml/badge.svg)](https://github.com/warlo/hass-abralife/actions/workflows/validate.yml)
-[![Tests](https://github.com/warlo/hass-abralife/actions/workflows/tests.yml/badge.svg)](https://github.com/warlo/hass-abralife/actions/workflows/tests.yml)
+[![Validate](https://github.com/warlo/ha-abralife/actions/workflows/validate.yml/badge.svg)](https://github.com/warlo/ha-abralife/actions/workflows/validate.yml)
+[![Tests](https://github.com/warlo/ha-abralife/actions/workflows/tests.yml/badge.svg)](https://github.com/warlo/ha-abralife/actions/workflows/tests.yml)
 
 Bring your [Abra](https://abralife.com) smart home into Home Assistant,
 including **Abra Waterguard** leak protection: the main water valve, Waterguard
@@ -65,13 +65,13 @@ report how it works.
 
 ### With HACS (recommended)
 
-[![Open your Home Assistant instance and open this repository in HACS.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=warlo&repository=hass-abralife&category=integration)
+[![Open your Home Assistant instance and open this repository in HACS.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=warlo&repository=ha-abralife&category=integration)
 
 Or by hand:
 
 1. In Home Assistant, open **HACS**.
 2. Open the menu (⋮, top right) and choose **Custom repositories**.
-3. Enter `https://github.com/warlo/hass-abralife`, choose type
+3. Enter `https://github.com/warlo/ha-abralife`, choose type
    **Integration**, and select **Add**.
 4. Search for **Abra** in HACS and select **Download**.
 5. Restart Home Assistant.
@@ -79,7 +79,7 @@ Or by hand:
 ### Manually
 
 1. Download the latest
-   [release](https://github.com/warlo/hass-abralife/releases).
+   [release](https://github.com/warlo/ha-abralife/releases).
 2. Copy the `custom_components/abralife` folder into the `custom_components`
    folder of your Home Assistant configuration (create it if it doesn't exist).
 3. Restart Home Assistant.
@@ -139,7 +139,7 @@ did not return data. Open an issue and include the log.
 
 **A device or value is missing or wrong**: Abra supports many device types and
 this integration has only been tested with some. Please open an
-[issue](https://github.com/warlo/hass-abralife/issues) and attach the
+[issue](https://github.com/warlo/ha-abralife/issues) and attach the
 diagnostics file: **Settings > Devices & services > Abra > ⋮ > Download
 diagnostics**. Tokens, e-mail addresses, serial numbers and MAC addresses are
 removed from that file.
@@ -155,7 +155,7 @@ logger:
 ```
 
 **Check your account outside Home Assistant**: see
-[TESTING.md](https://github.com/warlo/hass-abralife/blob/main/TESTING.md#1-check-your-account-with-the-probe-script).
+[TESTING.md](https://github.com/warlo/ha-abralife/blob/main/TESTING.md#1-check-your-account-with-the-probe-script).
 
 ## Limitations
 
@@ -175,9 +175,9 @@ logger:
 ## Development
 
 Contributions are welcome. See
-[TESTING.md](https://github.com/warlo/hass-abralife/blob/main/TESTING.md#6-run-the-automated-tests)
+[TESTING.md](https://github.com/warlo/ha-abralife/blob/main/TESTING.md#6-run-the-automated-tests)
 for running the tests.
 
 ## License
 
-[MIT](https://github.com/warlo/hass-abralife/blob/main/LICENSE)
+[MIT](https://github.com/warlo/ha-abralife/blob/main/LICENSE)
