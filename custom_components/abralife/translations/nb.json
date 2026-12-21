@@ -1,0 +1,254 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Logg inn på Abra",
+        "description": "Bruk e-post og passord fra Abra-appen. Passordet brukes bare til innloggingen. Home Assistant lagrer et innloggingstoken, ikke passordet ditt.",
+        "data": {
+          "email": "E-post",
+          "password": "Passord"
+        },
+        "data_description": {
+          "email": "E-postadressen du logger inn i Abra-appen med.",
+          "password": "Abra-passordet ditt. Det brukes bare til innloggingen og lagres ikke."
+        }
+      },
+      "mfa": {
+        "title": "Bekreftelseskode",
+        "description": "Skriv inn koden som ble sendt til {destination}.",
+        "data": {
+          "code": "Kode"
+        },
+        "data_description": {
+          "code": "Engangskoden, vanligvis 6 siffer."
+        }
+      },
+      "mfa_totp": {
+        "title": "Bekreftelseskode",
+        "description": "Skriv inn koden fra autentiseringsappen din.",
+        "data": {
+          "code": "Kode"
+        },
+        "data_description": {
+          "code": "Den 6-sifrede koden autentiseringsappen viser for Abra."
+        }
+      },
+      "reauth_confirm": {
+        "title": "Logg inn på Abra igjen",
+        "description": "Abra-innloggingen for {email} har utløpt. Skriv inn passordet for å logge inn igjen.",
+        "data": {
+          "email": "E-post",
+          "password": "Passord"
+        },
+        "data_description": {
+          "email": "E-postadressen du logger inn i Abra-appen med.",
+          "password": "Abra-passordet ditt. Det brukes bare til innloggingen og lagres ikke."
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Feil e-post eller passord.",
+      "cannot_connect": "Fikk ikke kontakt med Abra. Sjekk internettforbindelsen og prøv igjen.",
+      "unknown": "Uventet feil. Se loggen i Home Assistant.",
+      "invalid_code": "Koden er feil eller har utløpt.",
+      "not_confirmed": "Abra-kontoen er ikke bekreftet ennå. Fullfør registreringen i Abra-appen først.",
+      "password_reset": "Abra vil at du bytter passord. Logg inn i Abra-appen én gang, og prøv igjen.",
+      "mfa_setup_required": "Fullfør oppsettet av tofaktorautentisering i Abra-appen, og prøv igjen."
+    },
+    "abort": {
+      "already_configured": "Denne Abra-kontoen er allerede lagt til.",
+      "reauth_successful": "Logget inn igjen.",
+      "wrong_account": "Du logget inn med en annen Abra-konto. Bruk kontoen som oppføringen ble satt opp med.",
+      "no_api_access": "Innloggingen virket, men Abras API nektet tilgang for denne kontoen.",
+      "cannot_connect": "Fikk ikke kontakt med Abra. Sjekk internettforbindelsen og prøv igjen.",
+      "api_error": "Abra svarte med en feil: {error}",
+      "mfa_expired": "Innloggingen tok for lang tid. Start på nytt."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Innstillinger for Abra",
+        "data": {
+          "scan_interval": "Oppdateringsintervall",
+          "allow_control": "Tillat styring av enheter"
+        },
+        "data_description": {
+          "scan_interval": "Hvor ofte data hentes fra Abra, i sekunder.",
+          "allow_control": "Lar Home Assistant slå enheter av og på, åpne og stenge vannventiler, låse opp dører og kvittere eller aktivere alarmer. Av som standard."
+        }
+      }
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "fault": {
+        "name": "Feil"
+      },
+      "device_alarm": {
+        "name": "Alarm"
+      },
+      "armed": {
+        "name": "Aktivert"
+      },
+      "sensor_cable": {
+        "name": "Sensorkabel"
+      },
+      "valve_open": {
+        "name": "Ventil"
+      },
+      "water_guard_warning": {
+        "name": "Vannvakt-varsel"
+      },
+      "water_alarm": {
+        "name": "Vannalarm"
+      },
+      "fire_alarm": {
+        "name": "Brannalarm"
+      },
+      "security_alarm": {
+        "name": "Innbruddsalarm"
+      },
+      "burglar_alarm": {
+        "name": "Innbruddsalarm (gammel)"
+      },
+      "man_overboard_alarm": {
+        "name": "Mann over bord-alarm"
+      },
+      "alarm": {
+        "name": "Alarm"
+      }
+    },
+    "sensor": {
+      "voc": {
+        "name": "VOC"
+      },
+      "air_quality": {
+        "name": "Luftkvalitet"
+      },
+      "battery_voltage": {
+        "name": "Batterispenning"
+      },
+      "mains_voltage": {
+        "name": "Nettspenning"
+      },
+      "last_motion": {
+        "name": "Siste bevegelse"
+      },
+      "last_seen": {
+        "name": "Sist sett"
+      },
+      "valves_connected": {
+        "name": "Tilkoblede ventiler"
+      },
+      "target_temperature": {
+        "name": "Ønsket temperatur"
+      },
+      "position": {
+        "name": "Posisjon"
+      },
+      "ev_status": {
+        "name": "Laderstatus",
+        "state": {
+          "ev_not_connected": "Bil ikke tilkoblet",
+          "ready_to_charge": "Klar til lading",
+          "charging_on": "Lader",
+          "charging_off": "Lader ikke",
+          "charging_suspended_externally": "Pause fra lader eller bil",
+          "charging": "Lader"
+        }
+      },
+      "ev_session_energy": {
+        "name": "Energi denne økten"
+      },
+      "ev_session_cost": {
+        "name": "Kostnad denne økten"
+      },
+      "ev_session_started": {
+        "name": "Økten startet"
+      },
+      "ev_current": {
+        "name": "Ladestrøm"
+      },
+      "water_guard_mode": {
+        "name": "Vannvakt-modus",
+        "state": {
+          "normal": "Normal",
+          "no_valve": "Ingen ventil",
+          "overridden": "Overstyrt",
+          "restored": "Gjenopprettet",
+          "tamper_warning": "Sabotasjevarsel",
+          "tampered": "Sabotert"
+        }
+      }
+    },
+    "switch": {
+      "ev_charging": {
+        "name": "Lading"
+      },
+      "water_alarm_armed": {
+        "name": "Vannalarm aktivert"
+      },
+      "fire_alarm_armed": {
+        "name": "Brannalarm aktivert"
+      },
+      "security_alarm_armed": {
+        "name": "Innbruddsalarm aktivert"
+      },
+      "burglar_alarm_armed": {
+        "name": "Innbruddsalarm aktivert"
+      },
+      "man_overboard_alarm_armed": {
+        "name": "Mann over bord-alarm aktivert"
+      },
+      "alarm_armed": {
+        "name": "Alarm aktivert"
+      }
+    },
+    "number": {
+      "ev_charging_current": {
+        "name": "Ladestrøm"
+      }
+    },
+    "button": {
+      "resolve_water_alarm": {
+        "name": "Kvitter vannalarm"
+      },
+      "resolve_fire_alarm": {
+        "name": "Kvitter brannalarm"
+      },
+      "resolve_security_alarm": {
+        "name": "Kvitter innbruddsalarm"
+      },
+      "resolve_burglar_alarm": {
+        "name": "Kvitter innbruddsalarm"
+      },
+      "resolve_man_overboard_alarm": {
+        "name": "Kvitter mann over bord-alarm"
+      },
+      "resolve_alarm": {
+        "name": "Kvitter alarm"
+      }
+    }
+  },
+  "exceptions": {
+    "control_disabled": {
+      "message": "Styring av enheter er slått av. Slå på «Tillat styring av enheter» i innstillingene for Abra-integrasjonen."
+    },
+    "command_failed": {
+      "message": "Abra avviste kommandoen: {error}"
+    },
+    "setpoint_unknown": {
+      "message": "Gjeldende innstilt temperatur er ukjent, så ny temperatur kan ikke settes ennå. Prøv igjen etter neste oppdatering."
+    },
+    "update_failed": {
+      "message": "Kunne ikke hente data fra Abra: {error}"
+    },
+    "auth_failed": {
+      "message": "Abra godtar ikke lenger den lagrede innloggingen. Logg inn igjen."
+    },
+    "hvac_mode_not_supported": {
+      "message": "Denne enheten kan ikke settes til {mode} fra Home Assistant."
+    }
+  }
+}

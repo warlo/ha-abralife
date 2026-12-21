@@ -1,0 +1,48 @@
+{
+  "entity": {
+    "binary_sensor": {
+      "armed": {
+        "default": "mdi:shield-off-outline",
+        "state": { "on": "mdi:shield-check" }
+      },
+      "valve_open": {
+        "default": "mdi:valve-closed",
+        "state": { "on": "mdi:valve-open" }
+      },
+      "water_guard_warning": { "default": "mdi:water-alert" }
+    },
+    "sensor": {
+      "voc": { "default": "mdi:air-filter" },
+      "air_quality": { "default": "mdi:air-filter" },
+      "last_motion": { "default": "mdi:motion-sensor" },
+      "last_seen": { "default": "mdi:clock-check-outline" },
+      "valves_connected": { "default": "mdi:valve" },
+      "position": { "default": "mdi:window-shutter" },
+      "ev_status": { "default": "mdi:ev-station" },
+      "ev_session_started": { "default": "mdi:timer-play-outline" },
+      "water_guard_mode": { "default": "mdi:water-check" }
+    },
+    "switch": {
+      "ev_charging": { "default": "mdi:ev-station" },
+      "security_alarm_armed": {
+        "default": "mdi:shield-off-outline",
+        "state": { "on": "mdi:shield-check" }
+      },
+      "burglar_alarm_armed": {
+        "default": "mdi:shield-off-outline",
+        "state": { "on": "mdi:shield-check" }
+      }
+    },
+    "number": {
+      "ev_charging_current": { "default": "mdi:current-ac" }
+    },
+    "button": {
+      "resolve_water_alarm": { "default": "mdi:water-check" },
+      "resolve_fire_alarm": { "default": "mdi:fire-alert" },
+      "resolve_security_alarm": { "default": "mdi:shield-check" },
+      "resolve_burglar_alarm": { "default": "mdi:shield-check" },
+      "resolve_man_overboard_alarm": { "default": "mdi:lifebuoy" },
+      "resolve_alarm": { "default": "mdi:bell-check" }
+    }
+  }
+}

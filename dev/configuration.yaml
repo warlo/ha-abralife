@@ -1,0 +1,8 @@
+# Minimal Home Assistant config for testing this integration locally.
+# Used by docker-compose.yml. Your real Home Assistant does not need this file.
+default_config:
+
+logger:
+  default: info
+  logs:
+    custom_components.abralife: debug

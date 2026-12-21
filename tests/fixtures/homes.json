@@ -1,0 +1,571 @@
+[
+  {
+    "id": "home-1",
+    "homeInfo": {
+      "nickname": "Test home",
+      "homeType": "APARTMENT"
+    },
+    "hubs": [
+      {
+        "id": "hub-1",
+        "name": "Linkbox",
+        "hubType": "GATEWAY",
+        "productType": "HUB_WIFI",
+        "brandName": "Abra",
+        "firmwareVersion": "4.18.2",
+        "serialNumber": "LBX-10021",
+        "macAddress": "AA:BB:CC:DD:EE:01",
+        "area": {
+          "areaName": "Utility room"
+        },
+        "waterGuard": {
+          "mode": "NORMAL",
+          "showLevel1Warning": false,
+          "showLevel2Warning": false,
+          "tamperModeTriggersAt": null,
+          "overrideModeTriggeredAt": null
+        },
+        "traits": [
+          {
+            "traitType": "CONNECTION",
+            "commands": [],
+            "attributes": [
+              {
+                "__typename": "TraitAttributeIsConnected",
+                "editable": false,
+                "isConnected": true,
+                "reportedAt": "2026-12-20T10:00:00.000Z"
+              },
+              {
+                "__typename": "TraitAttributeGatewayConnected",
+                "ethernetConnected": false,
+                "wifiConnected": true,
+                "cellularConnected": false
+              }
+            ]
+          }
+        ],
+        "devices": [
+          {
+            "id": "dev-valve",
+            "deviceType": "WATER_VALVE",
+            "name": "Main water valve",
+            "serialNumber": "WG-82104",
+            "firmwareVersion": "2.9.1",
+            "manufacturer": null,
+            "area": {
+              "areaName": "Utility room"
+            },
+            "traits": [
+              {
+                "traitType": "STATUS",
+                "commands": [],
+                "attributes": [
+                  {
+                    "__typename": "TraitAttributeFault",
+                    "fault": []
+                  }
+                ]
+              },
+              {
+                "traitType": "CONNECTION",
+                "commands": [],
+                "attributes": [
+                  {
+                    "__typename": "TraitAttributeIsConnected",
+                    "editable": false,
+                    "isConnected": true,
+                    "reportedAt": "2026-12-20T09:58:00Z"
+                  }
+                ]
+              },
+              {
+                "traitType": "OPEN_CLOSE",
+                "commands": [
+                  "OPEN_PERCENT"
+                ],
+                "attributes": [
+                  {
+                    "__typename": "TraitAttributeOpenPercent",
+                    "editable": true,
+                    "openPercent": 100.0
+                  }
+                ]
+              },
+              {
+                "traitType": "INFO",
+                "commands": [],
+                "attributes": [
+                  {
+                    "__typename": "TraitAttributeValveInfo"
+                  },
+                  {
+                    "__typename": "TraitAttributeValveState"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "dev-valve2",
+            "deviceType": "WATERGUARD_VALVE",
+            "name": "Old water valve",
+            "serialNumber": "WG-1",
+            "firmwareVersion": "2.9.1",
+            "area": {
+              "areaName": "Utility room"
+            },
+            "traits": [
+              {
+                "traitType": "WATER",
+                "commands": [
+                  "UNLOCK"
+                ],
+                "attributes": [
+                  {
+                    "__typename": "TraitAttributeIsUnlocked",
+                    "editable": true,
+                    "isUnlocked": false
+                  },
+                  {
+                    "__typename": "TraitAttributeWaterValvesConnected",
+                    "waterValvesConnected": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "dev-smoke",
+            "deviceType": "SMOKE_DETECTOR",
+            "name": "Hall smoke alarm",
+            "serialNumber": "SD-11380",
+            "firmwareVersion": "1.22.0",
+            "manufacturer": null,
+            "area": {
+              "areaName": "Entrance"
+            },
+            "traits": [
+              {
+                "traitType": "POWER",
+                "commands": [],
+                "attributes": [
+                  {
+                    "__typename": "TraitAttributeCurrentPowerSourceLevel",
+                    "currentPowerSourceLevel": 87
+                  },
+                  {
+                    "__typename": "TraitAttributeLowBatteryWarning",
+                    "lowBatteryWarning": false
+                  }
+                ]
+              },
+              {
+                "traitType": "WARNING_DEVICE",
+                "commands": [],
+                "attributes": [
+                  {
+                    "__typename": "TraitAttributeAlarm",
+                    "alarm": "NO_ALARM",
+                    "snoozed": false
+                  },
+                  {
+                    "__typename": "TraitAttributeFault",
+                    "fault": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "dev-leak",
+            "deviceType": "WATER_LEAK_DETECTOR",
+            "name": "Kitchen water sensor",
+            "serialNumber": "WS-33892",
+            "firmwareVersion": "2.7.0",
+            "area": {
+              "areaName": "Kitchen"
+            },
+            "traits": [
+              {
+                "traitType": "CONNECTION",
+                "commands": [],
+                "attributes": [
+                  {
+                    "__typename": "TraitAttributeIsConnected",
+                    "editable": false,
+                    "isConnected": false,
+                    "reportedAt": "2026-12-18T10:00:00.000Z"
+                  }
+                ]
+              },
+              {
+                "traitType": "POWER",
+                "commands": [],
+                "attributes": [
+                  {
+                    "__typename": "TraitAttributeLowBatteryWarning",
+                    "lowBatteryWarning": true
+                  },
+                  {
+                    "__typename": "TraitAttributeBatteryVoltage",
+                    "dataType": "MILIVOLT",
+                    "batteryVoltage": 3100.0
+                  }
+                ]
+              },
+              {
+                "traitType": "SENSOR",
+                "commands": [],
+                "attributes": [
+                  {
+                    "__typename": "TraitAttributeAlarm",
+                    "alarm": "WATER_LEAK",
+                    "snoozed": false
+                  },
+                  {
+                    "__typename": "TraitAttributeTemperature",
+                    "temperature": 19.5
+                  },
+                  {
+                    "__typename": "TraitAttributeHumidity",
+                    "humidity": 55.0,
+                    "humidityIndicator": "HEALTHY"
+                  },
+                  {
+                    "__typename": "TraitAttributeWaterDetectorCableConnected",
+                    "waterDetectorCableConnected": false
+                  },
+                  {
+                    "__typename": "TraitAttributeLinkQuality"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "dev-thermostat",
+            "deviceType": "THERMOSTAT",
+            "name": "Bathroom heating",
+            "serialNumber": "TH-57200",
+            "firmwareVersion": "3.4.6",
+            "area": {
+              "areaName": "Bathroom"
+            },
+            "traits": [
+              {
+                "traitType": "SENSOR",
+                "commands": [],
+                "attributes": [
+                  {
+                    "__typename": "TraitAttributeTemperature",
+                    "temperature": 22.4
+                  },
+                  {
+                    "__typename": "TraitAttributeHumidity",
+                    "humidity": 42,
+                    "humidityIndicator": "HEALTHY"
+                  }
+                ]
+              },
+              {
+                "traitType": "TEMPERATURE_SETTING",
+                "commands": [
+                  "TEMPERATURE_SETPOINT"
+                ],
+                "attributes": [
+                  {
+                    "__typename": "TraitAttributeTemperatureSetpoint",
+                    "editable": true,
+                    "temperatureSetpoint": 23,
+                    "minSetpoint": 5,
+                    "maxSetpoint": 35
+                  },
+                  {
+                    "__typename": "TraitAttributeHeatingElementActive",
+                    "heatingElementActive": true
+                  }
+                ]
+              },
+              {
+                "traitType": "ON_OFF",
+                "commands": [
+                  "TURN_ON"
+                ],
+                "attributes": [
+                  {
+                    "__typename": "TraitAttributeIsOn",
+                    "editable": true,
+                    "isOn": true
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "dev-light",
+            "deviceType": "DIMMABLE_LIGHT",
+            "name": "Entrance lighting",
+            "serialNumber": "LT-42017",
+            "firmwareVersion": "2.1.4",
+            "area": {
+              "areaName": "Entrance"
+            },
+            "traits": [
+              {
+                "traitType": "ON_OFF",
+                "commands": [
+                  "TURN_ON"
+                ],
+                "attributes": [
+                  {
+                    "__typename": "TraitAttributeIsOn",
+                    "editable": true,
+                    "isOn": true
+                  }
+                ]
+              },
+              {
+                "traitType": "LIGHT",
+                "commands": [
+                  "BRIGHTNESS"
+                ],
+                "attributes": [
+                  {
+                    "__typename": "TraitAttributeBrightness",
+                    "editable": true,
+                    "brightness": 64
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "dev-color",
+            "deviceType": "COLOR_LIGHT",
+            "name": "Living room lamp",
+            "serialNumber": "LT-42018",
+            "firmwareVersion": "2.1.4",
+            "area": {
+              "areaName": "Living room"
+            },
+            "traits": [
+              {
+                "traitType": "ON_OFF",
+                "commands": [
+                  "TURN_ON"
+                ],
+                "attributes": [
+                  {
+                    "__typename": "TraitAttributeIsOn",
+                    "editable": true,
+                    "isOn": false
+                  }
+                ]
+              },
+              {
+                "traitType": "LIGHT",
+                "commands": [
+                  "BRIGHTNESS",
+                  "COLOR"
+                ],
+                "attributes": [
+                  {
+                    "__typename": "TraitAttributeBrightness",
+                    "editable": true,
+                    "brightness": 100
+                  },
+                  {
+                    "__typename": "TraitAttributeColor",
+                    "editable": true,
+                    "hue": 30,
+                    "saturation": 80
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "dev-plug",
+            "deviceType": "SMART_PLUG",
+            "name": "Coffee machine",
+            "serialNumber": "SP-1",
+            "firmwareVersion": "1.0.0",
+            "area": {
+              "areaName": "Kitchen"
+            },
+            "traits": [
+              {
+                "traitType": "ON_OFF",
+                "commands": [
+                  "TURN_ON"
+                ],
+                "attributes": [
+                  {
+                    "__typename": "TraitAttributeIsOn",
+                    "editable": true,
+                    "isOn": false
+                  }
+                ]
+              },
+              {
+                "traitType": "POWER",
+                "commands": [],
+                "attributes": [
+                  {
+                    "__typename": "TraitAttributeRunningPowerConsumption",
+                    "dataType": "INTEGER",
+                    "runningPowerConsumption": 1200.5
+                  },
+                  {
+                    "__typename": "TraitAttributeMainsVoltage",
+                    "dataType": "MILIVOLT",
+                    "mainsVoltage": 230100
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "dev-lock",
+            "deviceType": "DOOR_LOCK",
+            "name": "Front door",
+            "serialNumber": "DL-90117",
+            "firmwareVersion": "5.2.1",
+            "area": {
+              "areaName": "Entrance"
+            },
+            "traits": [
+              {
+                "traitType": "SMARTLOCK",
+                "commands": [
+                  "UNLOCK"
+                ],
+                "attributes": [
+                  {
+                    "__typename": "TraitAttributeIsUnlocked",
+                    "editable": true,
+                    "isUnlocked": false
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "dev-ev",
+            "deviceType": "ELECTRIC_CAR_CHARGER",
+            "name": "Garage charger",
+            "serialNumber": "EV-10381",
+            "firmwareVersion": "7.1.0",
+            "area": {
+              "areaName": "Garage"
+            },
+            "traits": [
+              {
+                "traitType": "ELECTRIC_VEHICLE_CHARGER",
+                "commands": [
+                  "EV_CHARGE",
+                  "EV_CHARGING_SPEED"
+                ],
+                "attributes": [
+                  {
+                    "__typename": "TraitAttributeElectricVehicleCharger",
+                    "editable": true,
+                    "status": "CHARGING_ON",
+                    "chargingStartedAt": "2026-12-20T08:00:00.000Z",
+                    "chargingFinishedAt": null,
+                    "chargingSessionCost": 25.5,
+                    "kwhCharged": 13.8,
+                    "currency": "NOK"
+                  },
+                  {
+                    "__typename": "TraitAttributeEvChargingSpeed",
+                    "editable": true,
+                    "evCurrentAmperage": 16,
+                    "evMinAmperage": 6,
+                    "evMaxAmperage": 32
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "dev-blind",
+            "deviceType": "OTHER",
+            "name": "Bedroom blind",
+            "serialNumber": "BL-1",
+            "firmwareVersion": "1.0.0",
+            "area": {
+              "areaName": "Bedroom"
+            },
+            "traits": [
+              {
+                "traitType": "OPEN_CLOSE",
+                "commands": [
+                  "OPEN_PERCENT"
+                ],
+                "attributes": [
+                  {
+                    "__typename": "TraitAttributeOpenPercent",
+                    "editable": true,
+                    "openPercent": 40
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "dev-multi",
+            "deviceType": "MULTISENSOR",
+            "name": "Office sensor",
+            "serialNumber": "MS-1",
+            "firmwareVersion": "1.0.0",
+            "area": {
+              "areaName": "Office"
+            },
+            "traits": [
+              {
+                "traitType": "SENSOR",
+                "commands": [],
+                "attributes": [
+                  {
+                    "__typename": "TraitAttributeCo2",
+                    "co2": 650
+                  },
+                  {
+                    "__typename": "TraitAttributeVoc",
+                    "dataType": "PPM",
+                    "voc": 2
+                  },
+                  {
+                    "__typename": "TraitAttributeMotionDetected",
+                    "lastMotionDetectedAt": "2026-12-20T09:30:00.000Z"
+                  }
+                ]
+              },
+              {
+                "traitType": "ON_OFF",
+                "commands": [],
+                "attributes": [
+                  {
+                    "__typename": "TraitAttributeIsOn",
+                    "editable": false,
+                    "isOn": true
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "home-2",
+    "homeInfo": {
+      "nickname": "Cabin",
+      "homeType": "DETACHED_HOUSE"
+    },
+    "hubs": []
+  }
+]

@@ -1,0 +1,30 @@
+[project]
+name = "hass-abralife"
+version = "0.1.0"
+description = "Home Assistant integration for Abra (Abralife) smart homes"
+requires-python = ">=3.13"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
+
+[tool.ruff]
+target-version = "py313"
+line-length = 88
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "RUF", "ASYNC", "PL"]
+ignore = [
+  "PLR0911", "PLR0912", "PLR0913", "PLR0915", "PLR2004",
+  "E501",
+  "RUF012",
+]
+
+[tool.ruff.lint.isort]
+known-first-party = ["custom_components.abralife"]
+combine-as-imports = true
+force-sort-within-sections = true
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["PLC0415", "PLR0917"]

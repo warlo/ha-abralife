@@ -1,0 +1,48 @@
+name: Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    # Weekly, to notice when Abra changes its API schema.
+    - cron: "0 5 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    name: Tests (${{ matrix.name }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: latest Home Assistant
+            python: "3.14"
+            requirements: requirements_test.txt
+            latest: true
+          - name: Home Assistant 2025.3 (minimum)
+            python: "3.13"
+            requirements: requirements_test_min.txt
+            latest: false
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python }}
+      - run: pip install -r ${{ matrix.requirements }}
+      - name: Lint
+        if: matrix.latest
+        run: |
+          ruff format --check .
+          ruff check .
+      - name: Unit tests
+        run: pytest -q
+      - name: GraphQL documents match Abra's published schema
+        if: matrix.latest
+        # Depends on developer.abralife.com; don't block pull requests on it.
+        continue-on-error: ${{ github.event_name == 'pull_request' }}
+        run: python scripts/validate_graphql.py

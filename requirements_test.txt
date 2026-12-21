@@ -1,0 +1,7 @@
+# Tests against the latest Home Assistant (see .github/workflows/tests.yml).
+pytest-homeassistant-custom-component==0.13.375
+# habluetooth 10 removed a function this harness patches; drop when fixed.
+habluetooth<10
+graphql-core==3.3.2
+aiohttp
+ruff==0.17.8

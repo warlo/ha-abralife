@@ -1,0 +1,17 @@
+# Local Home Assistant for testing the Abra integration.
+#   docker compose up -d      then open http://localhost:8123
+#   docker compose logs -f    to follow the log
+#   docker compose down       to stop (state stays in .ha-config/)
+services:
+  homeassistant:
+    image: ghcr.io/home-assistant/home-assistant:stable
+    container_name: abra-ha-dev
+    restart: unless-stopped
+    ports:
+      - "8123:8123"
+    environment:
+      - TZ=Europe/Oslo
+    volumes:
+      - ./.ha-config:/config
+      - ./dev/configuration.yaml:/config/configuration.yaml:ro
+      - ./custom_components/abralife:/config/custom_components/abralife:ro

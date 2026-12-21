@@ -1,0 +1,254 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Sign in to Abra",
+        "description": "Use the e-mail and password from the Abra app. The password is only used to sign in. Home Assistant keeps a login token, not your password.",
+        "data": {
+          "email": "E-mail",
+          "password": "Password"
+        },
+        "data_description": {
+          "email": "The e-mail you sign in to the Abra app with.",
+          "password": "Your Abra password. It is only used to sign in and is not stored."
+        }
+      },
+      "mfa": {
+        "title": "Verification code",
+        "description": "Enter the code sent to {destination}.",
+        "data": {
+          "code": "Code"
+        },
+        "data_description": {
+          "code": "The one-time code, usually 6 digits."
+        }
+      },
+      "mfa_totp": {
+        "title": "Verification code",
+        "description": "Enter the code from your authenticator app.",
+        "data": {
+          "code": "Code"
+        },
+        "data_description": {
+          "code": "The 6-digit code your authenticator app shows for Abra."
+        }
+      },
+      "reauth_confirm": {
+        "title": "Sign in to Abra again",
+        "description": "The Abra login for {email} has expired. Enter your password to sign in again.",
+        "data": {
+          "email": "E-mail",
+          "password": "Password"
+        },
+        "data_description": {
+          "email": "The e-mail you sign in to the Abra app with.",
+          "password": "Your Abra password. It is only used to sign in and is not stored."
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Wrong e-mail or password.",
+      "cannot_connect": "Could not reach Abra. Check the internet connection and try again.",
+      "unknown": "Unexpected error. Check the Home Assistant logs.",
+      "invalid_code": "The code is wrong or has expired.",
+      "not_confirmed": "This Abra account is not confirmed yet. Finish signing up in the Abra app first.",
+      "password_reset": "Abra wants you to change your password. Sign in to the Abra app once, then try again.",
+      "mfa_setup_required": "Finish setting up two-factor authentication in the Abra app, then try again."
+    },
+    "abort": {
+      "already_configured": "This Abra account is already set up.",
+      "reauth_successful": "Signed in again.",
+      "wrong_account": "You signed in with a different Abra account. Use the account this entry was set up with.",
+      "no_api_access": "Signed in, but Abra's API refused access for this account.",
+      "cannot_connect": "Could not reach Abra. Check the internet connection and try again.",
+      "api_error": "Abra returned an error: {error}",
+      "mfa_expired": "Signing in took too long. Start again."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Abra options",
+        "data": {
+          "scan_interval": "Update interval",
+          "allow_control": "Allow controlling devices"
+        },
+        "data_description": {
+          "scan_interval": "How often to fetch data from Abra, in seconds.",
+          "allow_control": "Lets Home Assistant switch devices, open and close water valves, unlock locks, and resolve or arm alarms. Off by default."
+        }
+      }
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "fault": {
+        "name": "Fault"
+      },
+      "device_alarm": {
+        "name": "Alarm"
+      },
+      "armed": {
+        "name": "Armed"
+      },
+      "sensor_cable": {
+        "name": "Sensor cable"
+      },
+      "valve_open": {
+        "name": "Valve"
+      },
+      "water_guard_warning": {
+        "name": "Water guard warning"
+      },
+      "water_alarm": {
+        "name": "Water alarm"
+      },
+      "fire_alarm": {
+        "name": "Fire alarm"
+      },
+      "security_alarm": {
+        "name": "Security alarm"
+      },
+      "burglar_alarm": {
+        "name": "Burglar alarm"
+      },
+      "man_overboard_alarm": {
+        "name": "Man overboard alarm"
+      },
+      "alarm": {
+        "name": "Alarm"
+      }
+    },
+    "sensor": {
+      "voc": {
+        "name": "VOC"
+      },
+      "air_quality": {
+        "name": "Air quality"
+      },
+      "battery_voltage": {
+        "name": "Battery voltage"
+      },
+      "mains_voltage": {
+        "name": "Mains voltage"
+      },
+      "last_motion": {
+        "name": "Last motion"
+      },
+      "last_seen": {
+        "name": "Last seen"
+      },
+      "valves_connected": {
+        "name": "Valves connected"
+      },
+      "target_temperature": {
+        "name": "Target temperature"
+      },
+      "position": {
+        "name": "Position"
+      },
+      "ev_status": {
+        "name": "Charger status",
+        "state": {
+          "ev_not_connected": "Car not connected",
+          "ready_to_charge": "Ready to charge",
+          "charging_on": "Charging",
+          "charging_off": "Not charging",
+          "charging_suspended_externally": "Paused by charger or car",
+          "charging": "Charging"
+        }
+      },
+      "ev_session_energy": {
+        "name": "Session energy"
+      },
+      "ev_session_cost": {
+        "name": "Session cost"
+      },
+      "ev_session_started": {
+        "name": "Session started"
+      },
+      "ev_current": {
+        "name": "Charging current"
+      },
+      "water_guard_mode": {
+        "name": "Water guard mode",
+        "state": {
+          "normal": "Normal",
+          "no_valve": "No valve",
+          "overridden": "Overridden",
+          "restored": "Restored",
+          "tamper_warning": "Tamper warning",
+          "tampered": "Tampered"
+        }
+      }
+    },
+    "switch": {
+      "ev_charging": {
+        "name": "Charging"
+      },
+      "water_alarm_armed": {
+        "name": "Water alarm armed"
+      },
+      "fire_alarm_armed": {
+        "name": "Fire alarm armed"
+      },
+      "security_alarm_armed": {
+        "name": "Security alarm armed"
+      },
+      "burglar_alarm_armed": {
+        "name": "Burglar alarm armed"
+      },
+      "man_overboard_alarm_armed": {
+        "name": "Man overboard alarm armed"
+      },
+      "alarm_armed": {
+        "name": "Alarm armed"
+      }
+    },
+    "number": {
+      "ev_charging_current": {
+        "name": "Charging current"
+      }
+    },
+    "button": {
+      "resolve_water_alarm": {
+        "name": "Resolve water alarm"
+      },
+      "resolve_fire_alarm": {
+        "name": "Resolve fire alarm"
+      },
+      "resolve_security_alarm": {
+        "name": "Resolve security alarm"
+      },
+      "resolve_burglar_alarm": {
+        "name": "Resolve burglar alarm"
+      },
+      "resolve_man_overboard_alarm": {
+        "name": "Resolve man overboard alarm"
+      },
+      "resolve_alarm": {
+        "name": "Resolve alarm"
+      }
+    }
+  },
+  "exceptions": {
+    "control_disabled": {
+      "message": "Device control is turned off. Turn on \"Allow controlling devices\" in the Abra integration options."
+    },
+    "command_failed": {
+      "message": "Abra rejected the command: {error}"
+    },
+    "setpoint_unknown": {
+      "message": "The current setpoint is unknown, so a new target can't be set yet. Try again after the next update."
+    },
+    "update_failed": {
+      "message": "Could not load data from Abra: {error}"
+    },
+    "auth_failed": {
+      "message": "Abra no longer accepts the saved login. Sign in again."
+    },
+    "hvac_mode_not_supported": {
+      "message": "This device can't be switched to {mode} from Home Assistant."
+    }
+  }
+}

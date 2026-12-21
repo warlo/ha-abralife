@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+.coverage
+htmlcov/
+
+# Local Home Assistant used by docker-compose.yml
+.ha-config/
+
+# Probe dumps can contain details about your home
+*dump*.json
+
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,13 @@
+{
+  "domain": "abralife",
+  "name": "Abra",
+  "codeowners": ["@warlo"],
+  "config_flow": true,
+  "documentation": "https://github.com/warlo/hass-abralife",
+  "integration_type": "hub",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/warlo/hass-abralife/issues",
+  "loggers": ["custom_components.abralife"],
+  "requirements": [],
+  "version": "0.1.0"
+}

@@ -1,0 +1,40 @@
+name: Bug report
+description: Something doesn't work, or a device or value is missing
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: Home Assistant version and integration version (Settings > About, HACS).
+      placeholder: "Home Assistant 2026.12.3, Abra 0.1.0"
+    validations:
+      required: true
+  - type: textarea
+    id: devices
+    attributes:
+      label: Abra devices involved
+      description: Device types and models, for example "water valve", "smoke detector", "thermostat".
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostics
+      description: >
+        Settings > Devices & services > Abra > ⋮ > Download diagnostics, then
+        drag the file here. Tokens, e-mail, serial numbers and MAC addresses
+        are removed from it.
+  - type: textarea
+    id: logs
+    attributes:
+      label: Log
+      description: >
+        Debug log lines from custom_components.abralife around the problem.
+        Remove anything personal (e-mail, addresses) before posting.
+      render: text
